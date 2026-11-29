@@ -1,0 +1,30 @@
+# CMake and IDE output
+/build*/
+/out/
+/.vs/
+/.vscode/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Compiled binaries and debug symbols
+*.exe
+*.dll
+*.pdb
+*.o
+*.a
+*.lib
+*.ilk
+
+# Local development and generated observations
+/.local/
+/release/
+/imgui.ini
+/samples.csv
+*.log
+.DS_Store
+Thumbs.db
